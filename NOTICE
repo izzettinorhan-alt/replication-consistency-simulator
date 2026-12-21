@@ -1,0 +1,5 @@
+Replication and Consistency Simulator — Orhan Engineering Labs (OEL)
+Copyright (c) 2026 İzzettin Orhan.
+MIT applies to this companion software and its software documentation.
+The book, cover, and separately copyrighted materials are not licensed by this notice.
+Python and SQLite are system/runtime dependencies, not bundled source or binaries.
